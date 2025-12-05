@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "date": "2025-10-05 10:42 AM",
+    "user": "Kamal Silva",
+    "action": "Redeemed Kasi ➔ Cash",
+    "status": "Successful",
+    "amount": "150 Kasi ➔ 900 LKR"
+  },
+  {
+    "id": 2,
+    "date": "2025-10-08 10:33 AM",
+    "user": "Sanduni Silva",
+    "action": "Purchased Kasi (Cash ➔ Kasi)",
+    "status": "Successful",
+    "amount": "1500 LKR ➔ 500 Kasi"
+  },
+  {
+    "id": 3,
+    "date": "2025-09-19 09:58 AM",
+    "user": "Admin",
+    "action": "Adjusted Kasi (+ bonus)",
+    "status": "Successful",
+    "amount": "+200 Kasi"
+  },
+  {
+    "id": 4,
+    "date": "2025-09-15 09:05 AM",
+    "user": "Kamal Silva",
+    "action": "Redeem Request Failed",
+    "status": "Unsuccessful",
+    "amount": "100 Kasi ➔ 600 LKR"
+  },
+  {
+    "id": 5,
+    "date": "2025-08-19 09:00 AM",
+    "user": "System",
+    "action": "Auto-sync / Batch Update",
+    "status": "Successful",
+    "amount": "-"
+  },
+  {
+    "id": 6,
+    "date": "2025-07-19 08:47 AM",
+    "user": "Sanduni Silva",
+    "action": "Purchased Kasi (Cash ➔ Kasi)",
+    "status": "Pending",
+    "amount": "3000 LKR ➔ 1000 Kasi"
+  },
+  {
+    "id": 7,
+    "date": "2025-06-19 08:23 AM",
+    "user": "Kamal Silva",
+    "action": "Redeem Request Failed",
+    "status": "Unsuccessful",
+    "amount": "100 Kasi ➔ 600 LKR"
+  },
+  {
+    "id": 8,
+    "date": "2025-05-19 08:15 AM",
+    "user": "Sanduni Silva",
+    "action": "Purchased Kasi (Cash ➔ Kasi)",
+    "status": "Pending",
+    "amount": "3000 LKR ➔ 1000 Kasi"
+  },
+  {
+    "id": 9,
+    "date": "2025-05-01 09:00 AM",
+    "user": "System",
+    "action": "Reward Adjustment",
+    "status": "Successful",
+    "amount": "+50 Kasi"
+  },
+  {
+    "id": 10,
+    "date": "2025-04-22 10:14 AM",
+    "user": "Admin",
+    "action": "Bonus Kasi Issued",
+    "status": "Successful",
+    "amount": "+100 Kasi"
+  },
+  {
+    "id": 11,
+    "date": "2025-04-10 02:33 PM",
+    "user": "Kamal Silva",
+    "action": "Purchased Kasi (Cash ➔ Kasi)",
+    "status": "Successful",
+    "amount": "2000 LKR ➔ 700 Kasi"
+  },
+  {
+    "id": 12,
+    "date": "2025-03-18 11:25 AM",
+    "user": "System",
+    "action": "Auto-sync / Batch Update",
+    "status": "Successful",
+    "amount": "-"
+  },
+  {
+    "id": 13,
+    "date": "2025-03-12 07:48 AM",
+    "user": "Sanduni Silva",
+    "action": "Redeem Request Failed",
+    "status": "Unsuccessful",
+    "amount": "150 Kasi ➔ 900 LKR"
+  },
+  {
+    "id": 14,
+    "date": "2025-02-28 03:55 PM",
+    "user": "Admin",
+    "action": "Adjusted Kasi Balance",
+    "status": "Successful",
+    "amount": "-50 Kasi"
+  },
+  {
+    "id": 15,
+    "date": "2025-02-10 08:42 AM",
+    "user": "Kamal Silva",
+    "action": "Redeemed Kasi ➔ Cash",
+    "status": "Successful",
+    "amount": "500 Kasi ➔ 3000 LKR"
+  },
+  {
+    "id": 16,
+    "date": "2025-01-29 10:12 AM",
+    "user": "System",
+    "action": "Auto-sync / Batch Update",
+    "status": "Successful",
+    "amount": "-"
+  },
+  {
+    "id": 17,
+    "date": "2025-01-10 04:17 PM",
+    "user": "Sanduni Silva",
+    "action": "Purchased Kasi (Cash ➔ Kasi)",
+    "status": "Pending",
+    "amount": "5000 LKR ➔ 1600 Kasi"
+  },
+  {
+    "id": 18,
+    "date": "2024-12-28 09:05 AM",
+    "user": "Admin",
+    "action": "Adjusted Kasi (+ promo)",
+    "status": "Successful",
+    "amount": "+300 Kasi"
+  },
+  {
+    "id": 19,
+    "date": "2024-12-15 07:35 AM",
+    "user": "System",
+    "action": "Batch Kasi Reset",
+    "status": "Successful",
+    "amount": "-"
+  },
+  {
+    "id": 20,
+    "date": "2024-12-05 10:45 AM",
+    "user": "Kamal Silva",
+    "action": "Redeem Request Failed",
+    "status": "Unsuccessful",
+    "amount": "250 Kasi ➔ 1500 LKR"
+  }
+]
